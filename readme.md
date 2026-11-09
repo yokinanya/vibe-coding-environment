@@ -30,4 +30,16 @@ npx skills add vercel-labs/agent-skills --global --skill react-best-practices
 npx skills add shadcn/ui --global --skill shadcn
 # 动效设计
 npx skills add mblode/agent-skills --global --skill ui-animation
+
+# 仓库自带（几个治理 AI 毛病的工作流，改自 Innei/ryugi 并去掉了画板依赖）
+npx skills add https://github.com/yokinanya/vibe-coding-environment --global --skill systematic-debugging    # 查 bug 强制先找根因，禁止瞎猜盲试
+npx skills add https://github.com/yokinanya/vibe-coding-environment --global --skill test-driven-development # 强制先写失败的测试再写实现，防 AI 糊弄
+npx skills add https://github.com/yokinanya/vibe-coding-environment --global --skill using-git-worktrees     # 防工作区搞乱，判断在原地改还是开 worktree
+npx skills add https://github.com/yokinanya/vibe-coding-environment --global --skill interface-craft        # 前端界面审美自检清单，专治 AI 廉价模板味
+npx skills add https://github.com/yokinanya/vibe-coding-environment --global --skill android-edge-to-edge   # Android / HyperOS 小白条与沉浸式适配
 ```
+
+## 许可证
+
+- 仓库本身：[MIT](LICENSE)
+- 上面那几个从 [Ryugi](https://github.com/Innei/ryugi) 移植过来的 skill 协议见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
