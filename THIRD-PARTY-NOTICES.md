@@ -44,10 +44,9 @@ SOFTWARE.
 
 ## 二、Ryugi License 1.0
 
-以下两个 skill 的骨架属于 Ryugi 原创内容，适用 **Ryugi License 1.0**：
+以下 skill 的骨架属于 Ryugi 原创内容，适用 **Ryugi License 1.0**：
 
 - `.agents/skills/interface-craft/`
-- `.agents/skills/using-git-worktrees/`
 
 该许可证**不是开源许可证**，要求所有副本与实质性部分都必须附带本许可证全文、版权声明与 Exhibit B（见其第 3.3 条）。以下为原文照录。
 
@@ -302,13 +301,12 @@ SOFTWARE.
 
 ## 三、本地修改说明
 
-上述四个 skill 在本仓库中做过如下修改，与上游不再逐字一致：
+上述三个 skill 在本仓库中做过如下修改，与上游不再逐字一致：
 
 | Skill | 修改内容 |
 | --- | --- |
 | `interface-craft` | 移除对 `ryugi:brainstorming`、`ryugi:artifacts`、`ryugi:verifying-ui` 的引用（这些 skill 未安装）；`artboard` 措辞改为中性的 `mockup` |
 | `systematic-debugging` | 移除 3 处对 `ryugi:verifying-ui` 的引用；`ryugi:test-driven-development` 改为 `test-driven-development` |
-| `test-driven-development` | `ryugi:using-git-worktrees` / `ryugi:executing-specs` 改为不带命名空间的本地引用 |
-| `using-git-worktrees` | 重写 `description` 使其不依赖其他 skill 触发；删除 `.ryugi/sdd/*/EXPLORING` 这条 Ryugi 专有路径 |
+| `test-driven-development` | 移除 `ryugi:` 命名空间前缀；删除对已移除的 `using-git-worktrees` skill 的引用 |
 
 原仓库地址：<https://github.com/Innei/ryugi>

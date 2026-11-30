@@ -30,9 +30,6 @@ Write the test first. Watch it fail. Write minimal code to pass.
 
 Thinking "skip TDD just this once"? Stop. That's rationalization.
 
-**Before the first edit:** using-git-worktrees decides where the
-work happens.
-
 ## The Iron Law
 
 ```
